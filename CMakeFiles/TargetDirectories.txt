@@ -1,0 +1,5 @@
+/home/rolo/work/gay/CMakeFiles/SudokuGame.dir
+/home/rolo/work/gay/CMakeFiles/edit_cache.dir
+/home/rolo/work/gay/CMakeFiles/rebuild_cache.dir
+/home/rolo/work/gay/CMakeFiles/SudokuGame_autogen_timestamp_deps.dir
+/home/rolo/work/gay/CMakeFiles/SudokuGame_autogen.dir
